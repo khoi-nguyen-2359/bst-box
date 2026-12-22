@@ -24,6 +24,55 @@ visualize Binary Tree on console UI in text-based presentation. Under this form,
 
 Currently the program demonstrates how AVL Tree changes through out insertion and deletion. The output is made with ASCII characters, and can be exported to or imported from a text file for sharing.
 
+## Program Usage
+
+As of v1.0.0, an instruction board is included at every step of the program.
+
+```
++--------------------------------------------------------------------+
+| BINARY SEARCH TREE CONSOLE VISUALIZATION                           |
++--------------------------------------------------------------------+
+| Please choose one action below:                                    |
+|     > [C]reate a binary search tree from random nodes.             |
+|     > [I]nsert nodes to current tree.                              |
+|     > [D]elete nodes from current tree.                            |
+|     > [V]iew current tree.                                         |
+|     > [R]eset current tree.                                        |
+|     > [E]xport to text file.                                       |
+|     > I[M]port from text file.                                     |
+|     > [Q]uit.                                                      |
+| Please enter your choice: [LETTER] [SPACE] [ARGUMENTS] [ENTER]     |
+| Example: "I 1 2 3" to insert 3 nodes, "E tree.txt" to export to fi |
++--------------------------------------------------------------------+
+c 10
+Creating tree with 10 random nodes: 2 15881 695 -489019 -276403 383064020 0 3998 -269651 2
+
++--------------------------------------------------------------------+
+| CURRENT TREE                                                       |
++--------------------------------------------------------------------+
+
+                           _____                          
+                          |     |                         
+               ___________| 695 |___________              
+              |           |_____|           |             
+              |                             |             
+          ____|____                      ___|___          
+         |         |                    |       |         
+      ___| -276403 |___               __| 15881 |__       
+     |   |_________|   |             |  |_______|  |      
+     |                 |             |             |      
+ ____|____            _|_         ___|__      _____|_____ 
+|         |          |   |       |      |    |           |
+| -489019 |        __| 0 |__     | 3998 |    | 383064020 |
+|_________|       |  |___|  |    |______|    |___________|
+                  |         |                             
+              ____|____    _|_                            
+             |         |  |   |                           
+             | -269651 |  | 2 |                           
+             |_________|  |___|                           
+                                      
+```
+
 ## Project Diagram
 ```
 ╭┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄╮
